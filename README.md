@@ -5,7 +5,7 @@
 💡 Passionate about building **AI-powered applications** and scalable **full-stack web solutions** that solve real-world problems. I enjoy turning ideas into impactful products while continuously learning new technologies.
 
 
----------------------------------------------------------------------------🎓 **Education**-----------------------------------------------------------------------------
+----------------------------------------------------🎓 **Education**--------------------------------------------------
 
 🎓 **B.Tech in Computer Science (AI & ML)**
 - 📍 Pranveer Singh Institute of Technology, Kanpur
@@ -13,7 +13,7 @@
 - 📊 CGPA: **81.4% (Till 6th Semester)**
 
 
------------------------------------------------------------------------------💼 **Experience**--------------------------------------------------------------------------
+-------------------------------------------------💼 **Experience**----------------------------------------------------
 
 ### 🐍 **Python Developer** | Zaalima Development *(Remote)*
 📅 **Mar 2025 – May 2025**
@@ -29,8 +29,7 @@
 - 🤝 Organized seminars connecting students with technical initiatives.
 
 
---------------------------------------------------------------------------💻 **Tech Stack**--------------------------------------------------------------------------
-
+--------------------------------------------------💻 **Tech Stack**---------------------------------------------------
 ### 👨‍💻 **Languages**
 - 🐍 Python
 - 💻 C/C++
@@ -64,7 +63,7 @@
 - 🧩 Object-Oriented Programming
 
 
------------------------------------------------------------------------🚀 **Featured Projects**----------------------------------------------------------------------
+-------------------------------------------------🚀 **Featured Projects**------------------------------------------------
 
 ### 🏘️ **Society Maintenance Tracker**
 A full-stack residential society management system with:
@@ -93,7 +92,7 @@ A responsive digital library platform for:
 
 
 
---------------------------------------------------------------------🏆 **Coding Achievements**-----------------------------------------------------------------------
+---------------------------------------------------🏆 **Coding Achievements**-----------------------------------------------
 
 🏅 **LeetCode:** **600+ Problems Solved** *(Top 2.5% Globally)*
 
@@ -102,7 +101,7 @@ A responsive digital library platform for:
 🏅 **GeeksforGeeks:** **200+ Problems Solved**
 
 
--------------------------------------------------------------------------📜 **Certifications**-----------------------------------------------------------------------
+----------------------------------------------------📜 **Certifications**----------------------------------------------------
 
 🏅 Reliance Foundation – Artificial Intelligence & Applied Machine Learning
 
@@ -116,7 +115,7 @@ A responsive digital library platform for:
 - OOP
 - Web Development
 
----------------------------------------------------------------------------🤝 **Let's Connect**-------------------------------------------------------------------------
+------------------------------------------------------🤝 **Let's Connect**-----------------------------------------------------
 
 📧 Email: **2k23.csaiml2313998@gmail.com**
 
